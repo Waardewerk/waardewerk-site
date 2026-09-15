@@ -20,6 +20,24 @@ export interface NewsItem {
 
 export const NEWS: NewsItem[] = [
   {
+    slug: 'supertrots-op-mens-en-verkeer',
+    title: 'Supertrots op Mens en Verkeer, en hoe jij dit voorbeeld kunt volgen',
+    date: '2026-09-15',
+    tag: 'Social Return',
+    image: '/mens-en-verkeer-daaban.jpg',
+    excerpt: 'Vijf maanden na het eerste idee staat Stichting Mens en Verkeer in bedrijf: de eerste kandidaten zijn aangenomen en aan het werk als verkeersregelaar.',
+    content: [
+      `Eind vorig jaar ontstond bij Rob van Meer het idee om iets sociaals te doen met mensen die langdurig zonder werk zitten. Er zijn veel mensen nodig in de infrasector, en tegelijk staan er heel veel werkloos langs de kant. Zo ontstond Stichting Mens en Verkeer: een organisatie die mensen met afstand tot de arbeidsmarkt duurzaam helpt aan een baan als verkeersregelaar.`,
+      `In maart ben ik vanuit Waardewerk Rob gaan ondersteunen bij de opzet, in drie fases.`,
+      `Fase 1: Richten (april 2026). De stichting is opgericht, het projectteam met Rob en Mahamuud stond, er zijn contacten gelegd met gemeentes en opleiders, subsidies zijn uitgezocht, leermeesters geselecteerd en gesprekken gevoerd met kandidaten.`,
+      `Fase 2: Inrichten (augustus 2026). De eerste kandidaten zijn aangenomen via Stroomopwaarts MVS en Gemeente Rotterdam, dank aan Marja Talen en Yasmin Asrih-Bousraou. Twee statushouders, dankzij Zippora Porcelijn al opgeleid, stonden meteen klaar om te beginnen. De eerste stopte na een week, andere ambities. De tweede, Daaban, heeft het prima naar zijn zin, zie de foto. Nu zijn we op zoek naar meer mensen en naar de opdrachten om ze aan het werk te zetten, met begeleiding die past bij het werk. Doel in deze fase: break even draaien, want sociaal ondernemen is ook gezond ondernemen.`,
+      `Fase 3: Verrichten (start november 2026). De overdracht, waarin ik afschaal naar een mentorrol zodat Mens en Verkeer volledig zelfstandig verder kan.`,
+      `Dit is precies waarom ik zo van ondernemerschap hou: een goed idee, neem een besluit, maak een plan, en ga het gewoon doen. Vijf maanden later ben je in bedrijf. Sta jezelf toe fouten te maken en te leren, buiten je comfortzone te treden. Zet de mens op één en wil je het goede doen, dan gaan er veel deuren voor je open.`,
+      `Mooi wanneer deze mensen straks doorstromen naar het infravak, ze zijn er hard nodig, al is dat niet Robs primaire doel. Het gaat erom dat ze meedoen en een volwaardige plek in de maatschappij krijgen.`,
+      `Wil je ook socialer ondernemen? Heb je een Social Return verplichting waar je niet goed raad mee weet, of zoek je een andere manier om aan arbeidskrachten te komen? Stuur me een bericht. Ook als je verkeersregelaars zoekt in de regio Rotterdam.`,
+    ],
+  },
+  {
     slug: 'praktijkmeesters-podcast-patrick-wagenaar',
     title: 'Te gast in de Praktijkmeesters podcast van Patrick Wagenaar',
     date: '2026-06-15',
