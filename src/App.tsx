@@ -16,6 +16,7 @@ import NieuwsPage from './pages/Nieuws';
 import NieuwsDetailPage from './pages/NieuwsDetail';
 import PrivacyPage from './pages/Privacy';
 import OverOnsPage from './pages/OverOns';
+import DeSocialeZaakPage from './pages/DeSocialeZaak';
 
 function HomePage() {
   const [modalOpen, setModalOpen] = useState(false);
@@ -51,6 +52,7 @@ export default function App() {
       <Route path="/nieuws/:slug" element={<NieuwsDetailPage />} />
       <Route path="/privacy" element={<PrivacyPage />} />
       <Route path="/over-ons" element={<OverOnsPage />} />
+      <Route path="/de-sociale-zaak" element={<DeSocialeZaakPage />} />
     </Routes>
   );
 }
